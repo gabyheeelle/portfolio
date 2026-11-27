@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gabe Basanez's portfolio in communications and digital marketing.">
+  <title>Gabe Basanez Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio-nav.js" defer></script>
+  <script src="sticky-header.js" defer></script>
+  <script src="hero-carousel.js" defer></script>
+  <script src="sample-works-carousel.js" defer></script>
+</head>
+<body class="homepage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="home-header">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="Image%20Assets/Name%20Logo%20%20-%20Original.png" width="1000" height="1000" alt="">
+        <span><strong>Gabe Basanez</strong><small>Comms &amp; Digital Marketing</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#skills-tools">Skills &amp; Tools</a>
+        <div class="portfolio-nav">
+          <a href="#portfolio">Portfolio</a>
+          <button class="portfolio-nav-toggle" type="button" aria-label="Portfolio pages" aria-expanded="false" aria-controls="portfolio-nav-links" hidden></button>
+          <ul id="portfolio-nav-links" class="portfolio-nav-links" role="list" hidden>
+            <li><a href="social-media.html">Social Media</a></li>
+            <li><a href="website-management.html">Website Management</a></li>
+            <li><a href="email-marketing.html">Email Marketing</a></li>
+            <li><a href="branding-and-graphics.html">Branding and Graphics</a></li>
+            <li><a href="ai-automation.html">AI Automation</a></li>
+          </ul>
+        </div>
+        <a href="#approach">Approach</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+      <a class="email-button button-primary" href="mailto:basanezg@gmail.com">Send an Email <span aria-hidden="true">&rarr;</span></a>
+    </header>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Digital Marketing &amp; Communications</p>
+        <h1 id="hero-title">Creative work with<br> a clear purpose.</h1>
+        <p class="intro">I’m Gabe Basanez. Explore my work in social media, websites, email marketing, design and AI.</p>
+        <div class="hero-actions">
+          <a class="email-button button-primary" href="mailto:basanezg@gmail.com">Send an Email <span aria-hidden="true">&rarr;</span></a>
+          <a class="hero-resume-link" href="resume.html">View Full Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="Featured portfolio work">
+        <div class="carousel-frame">
+          <button class="carousel-playback" type="button" hidden>Pause slideshow</button>
+          <div class="carousel-slides">
+            <div class="carousel-slide">
+              <img
+                src="Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-1050.webp"
+                srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-420.webp 420w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-840.webp 840w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-1050.webp 1050w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-1575.webp 1575w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-2100.webp 2100w"
+                sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
+                width="1050" height="500" alt="Email Marketing" fetchpriority="high">
+            </div>
+            <div class="carousel-slide" hidden>
+              <img
+                src="Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-1050.webp"
+                srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-420.webp 420w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-840.webp 840w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-1050.webp 1050w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-1575.webp 1575w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-2100.webp 2100w"
+                sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
+                width="1050" height="500" alt="Website Management" loading="lazy">
+            </div>
+            <div class="carousel-slide" hidden>
+              <img
+                src="Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1050.webp"
+                srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-420.webp 420w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-840.webp 840w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1050.webp 1050w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1575.webp 1575w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-2100.webp 2100w"
+                sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
+                width="1050" height="500" alt="Social Media" loading="lazy">
+            </div>
+            <div class="carousel-slide" hidden>
+              <img
+                src="Homepage%20Hero%20Section%20Images/responsive/21x10/ai-automation-1050.webp"
+                srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/ai-automation-420.webp 420w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/ai-automation-840.webp 840w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/ai-automation-1050.webp 1050w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/ai-automation-1575.webp 1575w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/ai-automation-2100.webp 2100w"
+                sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
+                width="1050" height="500" alt="AI Automation" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-pagination" role="group" aria-label="Choose a slide" hidden>
+          <button class="carousel-dot" type="button" aria-label="Show Email Marketing" aria-current="true"></button>
+          <button class="carousel-dot" type="button" aria-label="Show Website Management"></button>
+          <button class="carousel-dot" type="button" aria-label="Show Social Media"></button>
+          <button class="carousel-dot" type="button" aria-label="Show AI Automation"></button>
+        </div>
+        <span class="carousel-status" role="status"></span>
+      </div>
+    </section>
+
+    <div class="home-sections">
+      <section id="skills-tools" class="about-section" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="about-eyebrow">About Me</p>
+          <h2 id="about-title">What I can bring to the table</h2>
+          <p>Hi! I&rsquo;m Gabe, a digital marketing generalist with experience working with B2B organisations. I focus on long-term growth by bringing together lead generation, social media and community engagement.</p>
+          <p><strong>Here&rsquo;s what I can help you with:</strong></p>
+          <ul class="about-skills" role="list">
+            <li>Social Media Strategy &amp; Implementation</li>
+            <li>Lead Nurturing and Funnel Marketing</li>
+            <li>Branding &amp; Creatives</li>
+            <li>Paid Ads Management &amp; Landing Page Creation</li>
+            <li>Website Management &amp; Content Marketing</li>
+            <li>Email Marketing</li>
+          </ul>
+          <a class="email-button button-primary about-resume-button" href="resume.html">View Full Resume <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <img class="about-photo" src="Image%20Assets/My%20Image.jpg" width="1220" height="1627"
+             alt="Gabe Basanez at a trade show" loading="lazy" decoding="async">
+      </section>
+      <section id="portfolio" class="sample-works" aria-labelledby="sample-works-title">
+        <div class="sample-works-copy">
+          <p class="about-eyebrow">Sample Works</p>
+          <h2 id="sample-works-title">A Collection of My Sample Works and Capabilities</h2>
+          <p>Explore past projects across digital marketing, design and automation.</p>
+        </div>
+
+        <div class="works-carousel" role="region" aria-roledescription="carousel" aria-label="Portfolio categories">
+          <div class="works-viewport">
+            <div class="works-track">
+              <a class="work-card" href="social-media.html">
+                <img src="Image%20Assets/sample-works/social-media.webp" width="512" height="512" alt="" loading="lazy" decoding="async">
+                <span class="work-card-label">Social Media <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span></span>
+              </a>
+              <a class="work-card" href="website-management.html">
+                <img src="Image%20Assets/sample-works/website-management.webp" width="512" height="512" alt="" loading="lazy" decoding="async">
+                <span class="work-card-label">Website Management <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span></span>
+              </a>
+              <a class="work-card" href="email-marketing.html">
+                <img src="Image%20Assets/sample-works/email-marketing.webp" width="512" height="512" alt="" loading="lazy" decoding="async">
+                <span class="work-card-label">Email Marketing <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span></span>
+              </a>
+              <a class="work-card" href="branding-and-graphics.html">
+                <img src="Image%20Assets/sample-works/branding-and-graphics.webp" width="512" height="512" alt="" loading="lazy" decoding="async">
+                <span class="work-card-label">Branding and Graphics <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span></span>
+              </a>
+              <a class="work-card" href="ai-automation.html">
+                <img src="Image%20Assets/sample-works/ai-automation.webp" width="512" height="512" alt="" loading="lazy" decoding="async">
+                <span class="work-card-label">AI Automation <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="works-controls" hidden>
+            <div class="carousel-pagination" role="group" aria-label="Choose the first visible category">
+              <button class="carousel-dot" type="button" aria-label="Start with Social Media" aria-current="true"></button>
+              <button class="carousel-dot" type="button" aria-label="Start with Website Management"></button>
+              <button class="carousel-dot" type="button" aria-label="Start with Email Marketing"></button>
+              <button class="carousel-dot" type="button" aria-label="Start with Branding and Graphics"></button>
+              <button class="carousel-dot" type="button" aria-label="Start with AI Automation"></button>
+            </div>
+            <button class="works-playback" type="button">Pause</button>
+          </div>
+          <span class="carousel-status" role="status"></span>
+        </div>
+      </section>
+
+      <section id="featured-campaign" class="featured-campaign" aria-labelledby="campaign-title">
+        <div class="campaign-copy">
+          <p class="about-eyebrow">Featured Campaign</p>
+          <h2 id="campaign-title">Webinar Series with Partner Vendors</h2>
+          <div class="campaign-summary">
+            <h3>Problem</h3>
+            <p>Our lead generation relied mainly on paid ads. We explored a different way to attract customers. We also needed to grow our newsletter audience and strengthen our presence in the industry as a reliable, knowledgeable partner.</p>
+
+            <h3>Solution</h3>
+            <p>We ran a three-part webinar series on current industry trends, co-presented with our vendors Microsoft, Usecure and LastPass. Each session came with a partner offer. We promoted the series with topic-related content and a structured email sequence, then followed up with separate emails for attendees, early leavers and no-shows.</p>
+
+            <h3>Result</h3>
+            <ul>
+              <li>112 of 124 registrants (90%) subscribed to the monthly newsletter.</li>
+              <li>Attendance exceeded the 50% goal.</li>
+              <li>One attendee became a regular customer, with a year-long series of IT projects.</li>
+            </ul>
+          </div>
+          <a class="email-button button-secondary campaign-button" href="featured-campaign.html">Read more <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <img class="campaign-featured-image" src="Image%20Assets/Featured-campaign/Featured%20Campaign%20-%20Image%20for%20Homepage.jpg" width="1000" height="1000" alt="Promotional artwork for the three NSN Infotech webinars on Copilot, AI governance, and ransomware reporting." loading="lazy" decoding="async">
+      </section>
+    </div>
+
+    <section id="approach" class="ai-approach" aria-labelledby="ai-approach-title">
+      <div class="home-sections">
+        <div class="sample-works-copy">
+          <p class="about-eyebrow">AI Approach</p>
+          <h2 id="ai-approach-title">My Exploration with AI</h2>
+        </div>
+        <div class="ai-approach-grid">
+          <a class="work-card" href="ai-content-creation.html">
+            <img src="Image%20Assets/ai-approach/ai-content-creation.webp" width="640" height="800" alt="" loading="lazy" decoding="async">
+            <span class="work-card-label">
+              <span class="work-card-copy">
+                <strong>AI Content Creation</strong>
+                <span>Use AI to develop video and visual content that fits your brand.</span>
+              </span>
+              <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span>
+            </span>
+          </a>
+          <a class="work-card" href="ai-automation.html">
+            <img src="Image%20Assets/ai-approach/ai-automation.webp" width="640" height="800" alt="" loading="lazy" decoding="async">
+            <span class="work-card-label">
+              <span class="work-card-copy">
+                <strong>AI Automation</strong>
+                <span>Build workflows that take repetitive tasks off your team&rsquo;s plate.</span>
+              </span>
+              <span class="work-card-arrow" aria-hidden="true">&rsaquo;</span>
+            </span>
+          </a>
+          <div class="ai-approach-note">
+            <h3>My Exploration with AI</h3>
+            <p>I explore where AI can help with creative work and everyday processes. I keep human review in the workflow so the result fits the brand and the task.</p>
+            <a class="email-button button-primary" href="ai-automation.html">My Approach <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="tools" class="tools-section" aria-labelledby="tools-title">
+      <div class="home-sections">
+        <div class="sample-works-copy">
+          <p class="about-eyebrow">Tools That I Use</p>
+          <h2 id="tools-title">What&rsquo;s in My Digital Toolkit?</h2>
+          <p>I use these tools to plan campaigns, create content, track results and automate repetitive work.</p>
+        </div>
+        <ul class="tools-brick-grid" role="list">
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/claude.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Claude</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/chatgpt.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>ChatGPT</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/meta-business-suite.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Meta Business Suite</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/hootsuite.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Hootsuite</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/mailchimp.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Mailchimp</span>
+          </li>
+          <li class="tool-tile">
+            <img src="https://www.apollo.io/apple-icon.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Apollo.io</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/google-analytics.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Google Analytics</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/google-ads.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Google Ads</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/looker-studio.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Looker Studio</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/microsoft-clarity.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Microsoft Clarity</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/canva.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Canva</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/adobe-illustrator.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Adobe Illustrator</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/adobe-premiere.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Adobe Premiere</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/capcut-icon.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>CapCut</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/hubspot.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>HubSpot</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/microsoft-365.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Microsoft 365</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/notion.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Notion</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/clickup.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>ClickUp</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/slack.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Slack</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/microsoft-teams.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Microsoft Teams</span>
+          </li>
+          <li class="tool-tile">
+            <img class="tool-logo-flow" src="Image%20Assets/tool-logos/google-flow.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Google Flow</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/contact-icons/linkedin.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>LinkedIn Ads</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/buffer.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Buffer</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/wordpress.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>WordPress</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/godaddy.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>GoDaddy</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/lovable.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Lovable</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/codex.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>ChatGPT Codex</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/vercel.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Vercel</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/google-tag-manager.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Google Tag Manager</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/semrush.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Semrush</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/figma.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Figma</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/litmus.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Litmus</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/adobe-photoshop.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Adobe Photoshop</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/gemini.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Gemini</span>
+          </li>
+          <li class="tool-tile">
+            <img src="Image%20Assets/tool-logos/claude-code.svg" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span>Claude Code</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="home-sections contact-content">
+        <h2 id="contact-title">Let&rsquo;s Connect</h2>
+        <p>Have a project in mind? Tell me what you&rsquo;re working on.</p>
+        <a class="email-button button-primary" href="mailto:basanezg@gmail.com">Send an Email <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="home-sections">
+      <div class="footer-grid">
+        <div class="footer-profile">
+          <div class="brand">
+            <img class="brand-mark" src="Image%20Assets/Name%20Logo%20%20-%20Original.png" width="1000" height="1000" alt="">
+            <span><strong>Gabe Basanez</strong><small>Comms &amp; Digital Marketing</small></span>
+          </div>
+          <p>Communications and digital marketing professional exploring how AI can support creative work.</p>
+        </div>
+        <nav aria-label="Footer portfolio">
+          <h2>Portfolio</h2>
+          <ul class="footer-work-links" role="list">
+            <li><a href="#featured-campaign">Featured Campaign</a></li>
+            <li><a href="social-media.html">Social Media</a></li>
+            <li><a href="website-management.html">Website Management</a></li>
+            <li><a href="email-marketing.html">Email Marketing</a></li>
+            <li><a href="branding-and-graphics.html">Branding and Graphics</a></li>
+            <li><a href="ai-automation.html">AI Automation</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Connect with Me</h2>
+          <div class="footer-contact-links">
+            <a href="https://www.linkedin.com/in/gabrielle-basanez-32a1aa20a/" aria-label="Connect on LinkedIn">
+              <img src="Image%20Assets/contact-icons/linkedin.svg" width="22" height="22" alt="">
+            </a>
+            <a href="https://wa.me/639354375956" aria-label="Message me on WhatsApp">
+              <img src="Image%20Assets/contact-icons/whatsapp.svg" width="22" height="22" alt="">
+            </a>
+            <a href="mailto:basanezg@gmail.com" aria-label="Send me an email">
+              <img src="Image%20Assets/contact-icons/email.svg" width="22" height="22" alt="">
+            </a>
+          </div>
+          <a class="footer-resume-link" href="resume.html">View Resume</a>
+        </div>
+      </div>
+      <p class="footer-copyright">&copy; 2026 Gabe Basanez</p>
+    </div>
+  </footer>
+</body>
+</html>
