@@ -1,5 +1,6 @@
 {
   const portfolioNav = document.querySelector(".portfolio-nav");
+  const header = portfolioNav.closest(".site-header");
   const toggle = portfolioNav.querySelector(".portfolio-nav-toggle");
   const links = document.getElementById(toggle.getAttribute("aria-controls"));
 
@@ -34,4 +35,87 @@
   });
 
   toggle.hidden = false;
+
+  const mobileLayout = window.matchMedia([
+    "(max-width: 834px)",
+    "(max-width: 1024px) and (orientation: portrait)",
+    "(max-width: 1024px) and (max-height: 500px)",
+  ].join(", "));
+  const desktopNav = portfolioNav.closest("nav");
+  const menu = document.createElement("dialog");
+  menu.className = "mobile-menu";
+  menu.id = "mobile-menu";
+  menu.setAttribute("aria-label", "Site menu");
+  menu.innerHTML = `
+    <div class="mobile-menu-header">
+      <form method="dialog">
+        <button class="mobile-menu-control mobile-menu-close" type="submit" aria-label="Close menu" autofocus><span aria-hidden="true"></span></button>
+      </form>
+    </div>
+    <div class="mobile-menu-content">
+      <nav class="mobile-menu-directory" aria-label="Main navigation"></nav>
+      <address class="mobile-menu-contact">
+        <strong>Gabe Basanez</strong>
+        <span>Comms &amp; Digital Marketing</span>
+        <span>Email: <a href="mailto:basanezg@gmail.com">basanezg@gmail.com</a></span>
+        <span>WhatsApp: <a href="https://wa.me/639766358367">+63 976 635 8367</a></span>
+      </address>
+    </div>`;
+
+  menu.querySelector(".mobile-menu-header").prepend(header.querySelector(".brand").cloneNode(true));
+  const directory = menu.querySelector(".mobile-menu-directory");
+  const portfolio = document.createElement("details");
+  const summary = document.createElement("summary");
+  const portfolioLink = portfolioNav.querySelector("a").cloneNode(true);
+  summary.textContent = portfolioLink.textContent;
+  portfolioLink.textContent = "Portfolio overview";
+  const subpages = links.cloneNode(true);
+  subpages.removeAttribute("id");
+  subpages.className = "mobile-menu-subpages";
+  subpages.hidden = false;
+  const overview = document.createElement("li");
+  overview.append(portfolioLink);
+  subpages.prepend(overview);
+  portfolio.append(summary, subpages);
+
+  for (const item of desktopNav.children) {
+    directory.append(item === portfolioNav ? portfolio : item.cloneNode(true));
+  }
+
+  const menuButton = document.createElement("button");
+  menuButton.type = "button";
+  menuButton.className = "mobile-menu-control mobile-menu-open";
+  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.setAttribute("aria-haspopup", "dialog");
+  menuButton.setAttribute("aria-controls", menu.id);
+  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.innerHTML = '<span aria-hidden="true"></span>';
+
+  menuButton.addEventListener("click", () => {
+    setExpanded(false);
+    portfolio.open = false;
+    menu.showModal();
+    menu.scrollTop = 0;
+    menuButton.setAttribute("aria-expanded", "true");
+  });
+
+  menu.addEventListener("close", () => {
+    menuButton.setAttribute("aria-expanded", "false");
+  });
+
+  menu.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) menu.close();
+  });
+
+  mobileLayout.addEventListener("change", ({ matches }) => {
+    if (!matches && menu.open) {
+      menu.close();
+      desktopNav.querySelector("a").focus();
+    }
+  });
+
+  document.body.append(menu);
+  header.append(menuButton);
+  header.classList.add("has-mobile-menu");
 }
