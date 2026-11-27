@@ -55,27 +55,32 @@
     <div class="mobile-menu-content">
       <nav class="mobile-menu-directory" aria-label="Main navigation"></nav>
       <address class="mobile-menu-contact">
-        <strong>Gabe Basanez</strong>
-        <span>Comms &amp; Digital Marketing</span>
-        <span>Email: <a href="mailto:basanezg@gmail.com">basanezg@gmail.com</a></span>
-        <span>WhatsApp: <a href="https://wa.me/639766358367">+63 976 635 8367</a></span>
+        <a class="mobile-menu-contact-link" href="mailto:basanezg@gmail.com">
+          <span class="mobile-menu-contact-icon"><img src="Image%20Assets/contact-icons/email.svg" width="20" height="20" alt=""></span>
+          <span><strong>Email</strong><span>basanezg@gmail.com</span></span>
+        </a>
+        <a class="mobile-menu-contact-link" href="https://wa.me/639766358367">
+          <span class="mobile-menu-contact-icon"><img src="Image%20Assets/contact-icons/whatsapp.svg" width="20" height="20" alt=""></span>
+          <span><strong>WhatsApp</strong><span>+63 976 635 8367</span></span>
+        </a>
       </address>
     </div>`;
 
-  menu.querySelector(".mobile-menu-header").prepend(header.querySelector(".brand").cloneNode(true));
+  const brand = header.querySelector(".brand");
+  menu.querySelector(".mobile-menu-header").prepend(brand.cloneNode(true));
+  const contactBrand = document.createElement("div");
+  contactBrand.className = brand.className;
+  contactBrand.append(...brand.cloneNode(true).children);
+  menu.querySelector(".mobile-menu-contact").prepend(contactBrand);
+
   const directory = menu.querySelector(".mobile-menu-directory");
   const portfolio = document.createElement("details");
   const summary = document.createElement("summary");
-  const portfolioLink = portfolioNav.querySelector("a").cloneNode(true);
-  summary.textContent = portfolioLink.textContent;
-  portfolioLink.textContent = "Portfolio overview";
+  summary.textContent = portfolioNav.querySelector("a").textContent;
   const subpages = links.cloneNode(true);
   subpages.removeAttribute("id");
   subpages.className = "mobile-menu-subpages";
   subpages.hidden = false;
-  const overview = document.createElement("li");
-  overview.append(portfolioLink);
-  subpages.prepend(overview);
   portfolio.append(summary, subpages);
 
   for (const item of desktopNav.children) {
