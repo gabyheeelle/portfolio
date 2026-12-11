@@ -57,6 +57,17 @@
           <div class="carousel-slides">
             <div class="carousel-slide">
               <img
+                src="Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1050.webp"
+                srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-420.webp 420w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-840.webp 840w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1050.webp 1050w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1575.webp 1575w,
+                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-2100.webp 2100w"
+                sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
+                width="1050" height="500" alt="Social Media" fetchpriority="high">
+            </div>
+            <div class="carousel-slide" hidden>
+              <img
                 src="Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-1050.webp"
                 srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-420.webp 420w,
                         Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-840.webp 840w,
@@ -64,7 +75,7 @@
                         Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-1575.webp 1575w,
                         Homepage%20Hero%20Section%20Images/responsive/21x10/email-marketing-2100.webp 2100w"
                 sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
-                width="1050" height="500" alt="Email Marketing" fetchpriority="high">
+                width="1050" height="500" alt="Email Marketing" loading="lazy">
             </div>
             <div class="carousel-slide" hidden>
               <img
@@ -76,17 +87,6 @@
                         Homepage%20Hero%20Section%20Images/responsive/21x10/website-management-2100.webp 2100w"
                 sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
                 width="1050" height="500" alt="Website Management" loading="lazy">
-            </div>
-            <div class="carousel-slide" hidden>
-              <img
-                src="Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1050.webp"
-                srcset="Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-420.webp 420w,
-                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-840.webp 840w,
-                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1050.webp 1050w,
-                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-1575.webp 1575w,
-                        Homepage%20Hero%20Section%20Images/responsive/21x10/social-media-2100.webp 2100w"
-                sizes="calc(min(1200px, 100vw - 2 * clamp(16px, 4vw, 64px)) - 2 * clamp(8px, 1vw, 12px))"
-                width="1050" height="500" alt="Social Media" loading="lazy">
             </div>
             <div class="carousel-slide" hidden>
               <img
@@ -102,9 +102,9 @@
           </div>
         </div>
         <div class="carousel-pagination" role="group" aria-label="Choose a slide" hidden>
-          <button class="carousel-dot" type="button" aria-label="Show Email Marketing" aria-current="true"></button>
+          <button class="carousel-dot" type="button" aria-label="Show Social Media" aria-current="true"></button>
+          <button class="carousel-dot" type="button" aria-label="Show Email Marketing"></button>
           <button class="carousel-dot" type="button" aria-label="Show Website Management"></button>
-          <button class="carousel-dot" type="button" aria-label="Show Social Media"></button>
           <button class="carousel-dot" type="button" aria-label="Show AI Automation"></button>
         </div>
         <span class="carousel-status" role="status"></span>
